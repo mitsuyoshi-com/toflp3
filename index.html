@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOFエンジニアリング | 長崎県西海市の電気工事・太陽光メンテナンス</title>
+    <meta name="description" content="長崎県西海市のTOFエンジニアリング。電気工事、太陽光発電所保守メンテナンス、草刈り、パネル洗浄から練習用ゴルフボール販売まで。">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0ea5e9',   /* Sky Blue */
+                        secondary: '#10b981', /* Emerald Green */
+                        dark: '#1e293b',      /* Slate 800 */
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Styles for Hero Section */
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax effect */
+        }
+        
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Golf Section Background */
+        .golf-bg {
+            background-image: url('https://images.unsplash.com/photo-1535131749006-b7f58c99034b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-700 antialiased bg-slate-50">
+
+    <!-- Header -->
+    <header id="header" class="fixed w-full z-50 transition-all duration-300 bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold text-dark tracking-tighter">
+                        TOF<span class="text-primary">エンジニアリング</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-slate-600 hover:text-primary transition-colors font-medium">ホーム</a>
+                    <a href="#about" class="text-slate-600 hover:text-primary transition-colors font-medium">私たちについて</a>
+                    <a href="#services" class="text-slate-600 hover:text-primary transition-colors font-medium">事業内容</a>
+                    <a href="#results" class="text-slate-600 hover:text-primary transition-colors font-medium">施工実績</a>
+                    <a href="#company" class="text-slate-600 hover:text-primary transition-colors font-medium">会社概要</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-full bg-primary text-white font-bold hover:bg-sky-600 transition-all shadow-lg hover:shadow-primary/50 flex items-center gap-2">
+                        <i data-lucide="mail" class="w-4 h-4"></i> お問い合わせ
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-dark focus:outline-none">
+                        <i data-lucide="menu" class="w-8 h-8"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#home" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50 rounded-md">ホーム</a>
+                <a href="#about" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50 rounded-md">私たちについて</a>
+                <a href="#services" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50 rounded-md">事業内容</a>
+                <a href="#results" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50 rounded-md">施工実績</a>
+                <a href="#company" class="block px-3 py-2 text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50 rounded-md">会社概要</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-bold text-primary hover:bg-slate-50 rounded-md">お問い合わせ</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center hero-bg text-white">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-slate-900/60"></div>
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto" data-aos="fade-up" data-aos-duration="1000">
+            <h2 class="text-lg md:text-2xl font-bold mb-4 tracking-widest text-secondary uppercase">Future Energy Support</h2>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+                エネルギーの未来を、<br/>
+                確かな技術で守る。
+            </h1>
+            <p class="text-lg md:text-xl text-slate-200 mb-10 max-w-2xl mx-auto">
+                長崎県西海市を拠点に、太陽光発電メンテナンスから電気工事まで。<br class="hidden md:block">
+                地域のインフラと環境を支えるプロフェッショナルです。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#services" class="px-8 py-4 bg-white text-dark font-bold rounded-full hover:bg-slate-100 transition-all shadow-xl">
+                    サービスを見る
+                </a>
+                <a href="#contact" class="px-8 py-4 bg-primary text-white font-bold rounded-full hover:bg-sky-600 transition-all shadow-xl shadow-primary/30">
+                    ご相談・お見積り
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-white/70">
+            <i data-lucide="chevron-down" class="w-10 h-10"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <div class="relative">
+                        <img src="1.png" alt="施工風景" class="rounded-2xl shadow-2xl z-10 relative w-full aspect-[4/3] object-cover">
+                        <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-primary/10 rounded-full z-0"></div>
+                        <div class="absolute -top-6 -left-6 w-24 h-24 bg-secondary/10 rounded-full z-0"></div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <span class="text-primary font-bold tracking-wider text-sm uppercase mb-2 block">About Us</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-dark mb-6">
+                        地域に根ざした<br>
+                        きめ細やかな対応力
+                    </h2>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        TOFエンジニアリングは、長崎県西海市を中心に活動するエンジニアリング企業です。<br>
+                        太陽光発電所の安定稼働を支えるメンテナンス業務から、日常の電気工事、敷地の環境整備（草刈り）まで、お客様の「困った」を技術で解決します。
+                    </p>
+                    <p class="text-slate-600 mb-8 leading-relaxed">
+                        また、独自のルートで高品質な練習用ゴルフボールの販売も行っており、地域の皆様の多様なニーズにお応えしています。丁寧な仕事と迅速な対応をお約束します。
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="flex -space-x-2">
+                            <!-- Icon placeholders to represent trust -->
+                            <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center border-2 border-white"><i data-lucide="shield-check" class="text-primary w-5 h-5"></i></div>
+                            <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center border-2 border-white"><i data-lucide="zap" class="text-yellow-500 w-5 h-5"></i></div>
+                            <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center border-2 border-white"><i data-lucide="smile" class="text-secondary w-5 h-5"></i></div>
+                        </div>
+                        <span class="text-sm font-medium text-slate-500">安全・迅速・丁寧な施工</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-50 relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-secondary font-bold tracking-wider text-sm uppercase mb-2 block">Our Services</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">事業内容</h2>
+                <p class="text-slate-600">
+                    専門技術を活かした多角的なサービスを展開しています。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1: Solar Maintenance -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                        <i data-lucide="sun" class="w-7 h-7 text-primary group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">太陽光発電所保守メンテナンス</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        定期点検、トラブル対応、発電効率の監視など。大切な発電所資産を長期にわたり守り、収益最大化をサポートします。
+                    </p>
+                </div>
+
+                <!-- Service 2: Panel Cleaning -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-cyan-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-cyan-500 transition-colors">
+                        <i data-lucide="droplets" class="w-7 h-7 text-cyan-500 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">パネル洗浄</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        パネルの汚れは発電効率の低下に直結します。専用機材を使用し、パネルを傷つけずに汚れを徹底除去します。
+                    </p>
+                </div>
+
+                <!-- Service 3: Electrical Work -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-yellow-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-yellow-500 transition-colors">
+                        <i data-lucide="zap" class="w-7 h-7 text-yellow-500 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">電気工事</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        一般住宅から産業用設備まで。コンセントの増設から配線工事まで、安全第一で施工いたします。
+                    </p>
+                </div>
+
+                <!-- Service 4: Mowing -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-14 h-14 bg-green-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-500 transition-colors">
+                        <i data-lucide="flower" class="w-7 h-7 text-green-500 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">草刈り・環境整備</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        発電所敷地内や遊休地の草刈りを行います。雑草によるパネルへの影の影響を防ぎ、景観と安全を保ちます。
+                    </p>
+                </div>
+
+                <!-- Service 5: Golf Balls (Featured) -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group col-span-1 md:col-span-2 lg:col-span-2 border-2 border-primary/10" data-aos="fade-up" data-aos-delay="500">
+                    <div class="flex flex-col md:flex-row gap-6 items-start">
+                        <div class="flex-1">
+                            <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-indigo-500 transition-colors">
+                                <i data-lucide="circle-dot" class="w-7 h-7 text-indigo-500 group-hover:text-white transition-colors"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark mb-3">練習用ゴルフボール販売</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                コストパフォーマンスに優れた練習用ゴルフボール（ロストボール等）の販売を行っております。個人のお客様から練習場様まで、幅幅広く対応可能です。
+                            </p>
+                            <a href="#contact" class="inline-flex items-center text-primary font-bold hover:underline">
+                                在庫・価格を問い合わせる <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                            </a>
+                        </div>
+                        <img src="5.png" alt="ゴルフボール" class="w-full md:w-48 h-32 rounded-lg overflow-hidden flex-shrink-0 object-cover shadow-sm">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-primary font-bold tracking-wider text-sm uppercase mb-2 block">Our Projects</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">施工実績</h2>
+                <p class="text-slate-600">近年の主な施工・メンテナンス実績をご紹介します。</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="group" data-aos="fade-up" data-aos-delay="100">
+                    <img src="2.png" alt="太陽光発電所 定期点検" class="aspect-video w-full object-cover rounded-xl mb-4 shadow-sm group-hover:shadow-md transition-all">
+                    <h3 class="font-bold text-dark mb-1">太陽光発電所 定期点検</h3>
+                    <p class="text-xs text-slate-500">長崎県内・2023年施工</p>
+                </div>
+                <!-- Project 2 -->
+                <div class="group" data-aos="fade-up" data-aos-delay="200">
+                    <img src="3.png" alt="太陽光パネル洗浄工事" class="aspect-video w-full object-cover rounded-xl mb-4 shadow-sm group-hover:shadow-md transition-all">
+                    <h3 class="font-bold text-dark mb-1">太陽光パネル洗浄工事</h3>
+                    <p class="text-xs text-slate-500">長崎県内・2023年施工</p>
+                </div>
+                <!-- Project 3 -->
+                <div class="group" data-aos="fade-up" data-aos-delay="300">
+                    <img src="4.png" alt="発電所敷地内 草刈り代行" class="aspect-video w-full object-cover rounded-xl mb-4 shadow-sm group-hover:shadow-md transition-all">
+                    <h3 class="font-bold text-dark mb-1">発電所敷地内 草刈り代行</h3>
+                    <p class="text-xs text-slate-500">長崎県内・2023年施工</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Banner (Instagram) -->
+    <section class="py-12 bg-gradient-to-r from-pink-500 to-purple-600 text-white overflow-hidden relative">
+        <div class="absolute inset-0 bg-black/10"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center" data-aos="zoom-in">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4 flex items-center justify-center gap-3">
+                <i data-lucide="instagram" class="w-8 h-8"></i>
+                Follow Us on Instagram
+            </h2>
+            <p class="mb-8 text-white/90">最新の施工事例や、日々の活動の様子をインスタグラムで更新中！</p>
+            <a href="https://www.instagram.com/tof71603?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-pink-600 font-bold px-8 py-3 rounded-full hover:bg-slate-100 transition-colors shadow-lg">
+                Instagramを見る
+            </a>
+        </div>
+    </section>
+
+    <!-- Company Profile -->
+    <section id="company" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <span class="text-secondary font-bold tracking-wider text-sm uppercase mb-2 block">Company</span>
+                <h2 class="text-3xl font-bold text-dark">会社概要</h2>
+            </div>
+            
+            <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up">
+                <div class="divide-y divide-slate-200">
+                    <div class="grid grid-cols-1 md:grid-cols-3 p-6 hover:bg-white transition-colors">
+                        <div class="font-bold text-slate-500 md:col-span-1">屋号</div>
+                        <div class="text-dark font-medium md:col-span-2">TOFエンジニアリング</div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 p-6 hover:bg-white transition-colors">
+                        <div class="font-bold text-slate-500 md:col-span-1">代表者</div>
+                        <div class="text-dark font-medium md:col-span-2">中村 敏行</div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 p-6 hover:bg-white transition-colors">
+                        <div class="font-bold text-slate-500 md:col-span-1">所在地</div>
+                        <div class="text-dark font-medium md:col-span-2">
+                            〒857-2302<br>
+                            長崎県西海市大瀬戸町瀬戸樫浦郷2276-62
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 p-6 hover:bg-white transition-colors">
+                        <div class="font-bold text-slate-500 md:col-span-1">事業内容</div>
+                        <div class="text-dark font-medium md:col-span-2">
+                            電気工事<br>
+                            太陽光発電所保守メンテナンス<br>
+                            草刈り<br>
+                            パネル洗浄<br>
+                            練習用ゴルフボール販売
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-slate-900 text-white relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-primary font-bold tracking-wider text-sm uppercase mb-2 block">Contact</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">お問い合わせ</h2>
+                <p class="text-slate-400">
+                    お見積り、ご相談などお気軽にご連絡ください。<br>
+                    お急ぎの方はお電話にてお願いいたします。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div data-aos="fade-right">
+                    <h3 class="text-xl font-bold mb-6 border-l-4 border-primary pl-4">ご連絡先</h3>
+                    
+                    <div class="space-y-6">
+                        <a href="tel:080-2480-0488" class="block group">
+                            <div class="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-primary hover:border-primary transition-all duration-300">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white/20">
+                                    <i data-lucide="phone" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-400 group-hover:text-white/80 mb-1">お電話でのお問い合わせ</p>
+                                    <p class="text-2xl font-bold font-mono">080-2480-0488</p>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a href="mailto:nk511203@gmail.com" class="block group">
+                            <div class="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-primary hover:border-primary transition-all duration-300">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white/20">
+                                    <i data-lucide="mail" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-400 group-hover:text-white/80 mb-1">メールでのお問い合わせ</p>
+                                    <p class="text-lg font-medium break-all">nk511203@gmail.com</p>
+                                </div>
+                            </div>
+                        </a>
+                        
+                        <div class="p-6 bg-slate-800 rounded-xl mt-8 border border-slate-700">
+                            <p class="text-sm text-slate-400 mb-2">営業時間など</p>
+                            <p class="leading-relaxed">
+                                現場に出ていることが多いため、お電話に出られない場合がございます。<br>
+                                その際は折り返しご連絡いただくか、メール・SMS等でメッセージを残していただければ幸いです。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Mockup -->
+                <div data-aos="fade-left">
+                     <h3 class="text-xl font-bold mb-6 border-l-4 border-primary pl-4">お問い合わせフォーム</h3>
+                     <form class="space-y-4" onsubmit="event.preventDefault(); alert('これはデモ画面です。実際にはメール送信処理が実装されます。');">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-400 mb-1">お名前</label>
+                            <input type="text" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-primary focus:bg-white/10 text-white transition-colors" placeholder="山田 太郎">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-400 mb-1">メールアドレス</label>
+                            <input type="email" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-primary focus:bg-white/10 text-white transition-colors" placeholder="example@gmail.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-400 mb-1">お問い合わせ内容</label>
+                            <textarea rows="4" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-primary focus:bg-white/10 text-white transition-colors" placeholder="ご用件をご記入ください"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white font-bold py-4 rounded-lg hover:bg-sky-600 transition-all shadow-lg shadow-primary/30 mt-2">
+                            送信する
+                        </button>
+                     </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-slate-400 py-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <span class="text-xl font-bold text-white tracking-tighter block mb-2">
+                    TOF<span class="text-primary">エンジニアリング</span>
+                </span>
+                <p class="text-sm">長崎県西海市大瀬戸町瀬戸樫浦郷2276-62</p>
+            </div>
+            <div class="flex gap-6">
+                <a href="https://www.instagram.com/tof71603?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="text-slate-400 hover:text-white transition-colors">
+                    <i data-lucide="instagram" class="w-6 h-6"></i>
+                </a>
+            </div>
+        </div>
+        <div class="text-center mt-10 text-xs text-slate-600">
+            &copy; 2024 TOF Engineering. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    
+    <!-- Initialize Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 800,
+        });
+    </script>
+
+    <!-- UI Logic -->
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Header Background on Scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('glass-nav');
+                header.classList.remove('bg-white'); // Ensure full opacity logic if needed
+            } else {
+                header.classList.remove('glass-nav');
+                header.classList.add('bg-white');
+            }
+        });
+    </script>
+</body>
+</html>
